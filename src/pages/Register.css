@@ -1,0 +1,72 @@
+.reg-bg{
+    background-color: aquamarine;
+    padding: 100px;
+    height: 550px;
+}
+
+.reg-box{
+    background-color: white;
+    height: 600px;
+    
+    display: flex;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+.general{
+    width: 50%;
+    padding: 40px;
+}
+
+.reg-contact{
+    width: 50%;
+    padding: 40px;
+    background-color: blue;
+}
+
+.register-label{
+    background-color: none;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid gray;
+    height: 40px;
+    width: 100%;
+}
+
+.register-label::placeholder{
+    color: black;
+    font-size: larger;
+}
+
+select{
+    background-color: none;
+    background: transparent;
+    font-size: larger;
+    border: none;
+    border-bottom: 1px solid gray;
+    height: 40px;
+    width: 100%;
+}
+
+.info{
+    color: blue;
+    font-weight: lighter;
+}
+
+.cont{
+    color: white;
+    font-weight: lighter;
+}
+
+.reg-button{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    height: 40px;
+    padding: 20px;
+    font-size: larger;
+    border-radius: 20px;
+}

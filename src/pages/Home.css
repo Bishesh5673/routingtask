@@ -1,0 +1,32 @@
+.home{
+    background-image: url(https://lms.ncit.edu.np/moodle/pluginfile.php/1252/course/overviewfiles/BCA-800x500.png);
+    height: 550px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    /* border: 2px solid red; */
+}
+
+.home-content{
+    color: white;
+    width: 300px;
+    font-size: larger;
+    font-family: sans-serif;
+}
+
+h1,p{
+    margin-bottom: 40px;
+}
+
+.started{
+    background-color: red;
+    font-size: larger;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    height: 50px;
+    width: 150px;
+}
